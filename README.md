@@ -90,12 +90,3 @@ These insights help match the **right campaign to the right customer segment**, 
 - Jupyter Notebook
 
 ---
-
-## Author
-
-**Md ShahNawaj**  
-_Data Science enthusiast focused on real-world business impact._
-
----
-
-Feel free to fork this repo, open issues, or suggest improvements!
